@@ -4,7 +4,7 @@ export const profile = {
     location: "Delhi, India",
     email: "chiragsingla014@protonmail.com",
     avatar: "/profile-picture.jpg",
-    resumePath: "/resume.pdf",
+    resumePath: "/chiragsinglaresume.pdf",
 
     intro:
     "I am a Full Stack Engineer with heavy focus on clean, scalable and optimised Backend Architecture",
@@ -48,8 +48,17 @@ export const profile = {
             description:
             `A non-linear, type-safe knowledge graph application built to break the boundaries of traditional notes structures. Orbital allows users to connect notes, tasks, and media into a recursive, interconnected network.`,
             image: "./orbital.png",
-            tech: ["MongoDB","Express","React", "Node.js", "TypeScript", "Zod", "Tailwind"],
+            tech: ["TypeScript","Express","React", "Node.js", "MongoDB", "Zod", "Tailwind"],
             link: "https://orbital.chiragsingla014.dev",
+        },
+                {
+            id: 2,
+            title: "sharecycle",
+            description:
+            `A collaborative web application designed to eliminate waste through community logistics. ShareCycle allows users to seamlessly switch between donor, recipient, and rider roles to fulfill real-time crowd-sourced listings.`,
+            image: "./sharecycle.png",
+            tech: ["Python","Django","WhiteNoise", "HTML", "CSS"],
+            link: "https://sharecycle.chiragsingla014.dev",
         },
     ],
 
